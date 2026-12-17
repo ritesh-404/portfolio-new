@@ -13,61 +13,14 @@ import threadOtterNew from "../../assets/new_portfolio/thread_otter_newPortfolio
 
 export default function HeroSectionsCaseStudy() {
   return (
-    <CaseStudyLayout
-      title="Hero sections"
-      overview="Four self-initiated startup hero redesigns focused on making each product easier to understand."
-      snapshot={[
-        { label: "Problem", text: "Startup heroes often hid the product’s value behind vague claims or crowded layouts." },
-        { label: "My contribution", text: "I researched four products and redesigned each hero section independently." },
-        { label: "Approach", text: "Clarified the message, simplified hierarchy, and tailored visuals and next steps to each product." },
-        { label: "Outcome", text: "Four clearer hero concepts; performance and conversion effects were not tested." },
-      ]}
-    >
+    <CaseStudyLayout title="Hero sections">
       {/* ------------------------------------------------------------ */}
-      <Section title="Why I keep doing this" toc="Why I do this">
+      <Section title="" toc="">
         <P>
-          I like fixing broken interfaces. In my free time I go through lists of
-          new startups, mostly from VC databases like Y Combinator, pick one
-          whose product I find interesting, and redesign its hero section. The
-          hero is the first thing a visitor sees, so it's where a confusing page
-          costs the most.
-        </P>
-        <P>
-          This case study covers four of those redesigns: ByteAsk, HyperProbe,
-          OpenSEO and Thread Otter. I'm not connected to any of these companies,
-          and I didn't have their numbers. Everything here is my own thinking,
-          based on studying the page and working out who it's for.
-        </P>
-        <P>
-          <strong className="font-medium text-white">A note on dates:</strong>{" "}
-          the screenshots in this case study were taken before september 2026.
-          If any of these companies has updated its site since then, my
-          comparison no longer matches the live page, and that would be a
-          different case.
-        </P>
-      </Section>
-
-      {/* ------------------------------------------------------------ */}
-      <Section title="How I start, before I open Figma" toc="How I start">
-        <P>
-          Before I design anything I try to answer two questions: what does this
-          company actually do, and who is it trying to sell to? I read the site,
-          the docs if there are any, and how the founders describe the product
-          themselves. I can't fix a hero until I know what it's supposed to say.
-        </P>
-        <P>Then I look at the existing hero and ask four things:</P>
-        <UL className="list-decimal">
-          <li>Can I tell what this is within five seconds?</li>
-          <li>Is it clear who it's for?</li>
-          <li>Is there one obvious next step?</li>
-          <li>Is there something on screen that shows it works?</li>
-        </UL>
-        <P>
-          The problems I found came in a few repeating shapes: too many things
-          at the same volume, the real explanation hiding in small text, and
-          nothing to look at that shows the product. I also try to leave alone
-          what already works. Every company here had a good badge, good copy
-          somewhere, or a clever idea I didn't want to throw out.
+          <strong className="font-medium text-[#ededed]">Note : </strong>{" "}
+          Screenshots in this case study were captured before September 2026. If
+          any site has changed since then, the comparison no longer reflects the
+          live page.
         </P>
       </Section>
 
@@ -76,13 +29,6 @@ export default function HeroSectionsCaseStudy() {
         title="ByteAsk: a calmer page for people who read compiler errors"
         toc="ByteAsk"
       >
-        <P>
-          ByteAsk makes an AI coding agent for C and C++. It runs in your
-          terminal, edits the code, then runs the compiler, the sanitizers and
-          your tests to check its own work. The people using it write systems
-          code: trading, automotive, chips, defence. They read carefully, they
-          live in a terminal, and they don't trust hype.
-        </P>
         <P>
           The old hero was loud for that audience. The headline ran almost edge
           to edge in huge bold type, half black and half green. The paragraph
@@ -147,14 +93,6 @@ export default function HeroSectionsCaseStudy() {
 
       {/* ------------------------------------------------------------ */}
       <Section title="HyperProbe: one color, one button" toc="HyperProbe">
-        <P>
-          HyperProbe is a debugging tool for production. When something breaks
-          in a live service, it lets your coding agent (Cursor, Claude Code,
-          Codex and so on) place a read-only probe on a line of running code and
-          see what the variables actually were, without adding a log line and
-          redeploying. It's built for backend teams, especially whoever is on
-          call at 2am.
-        </P>
         <P>
           The old hero had a great idea in it: a fake alert strip at the top
           that read "02:47 AM, order-service, 847 failures, @priya paged".
@@ -225,15 +163,6 @@ export default function HeroSectionsCaseStudy() {
         toc="OpenSEO"
       >
         <P>
-          OpenSEO is an open-source SEO tool, meant as a lighter and cheaper
-          alternative to Semrush and Ahrefs. It does keyword research,
-          backlinks, rank tracking and site audits, and it connects to an AI
-          agent so the agent can use the data directly. The people who land here
-          are founders, marketers and SEOs who already know the big tools and
-          find them expensive or bloated. Many of them already work with an AI
-          agent.
-        </P>
-        <P>
           The old hero was clean, which was good. But after the button there was
           nothing: a big empty gap and no hint of what the product looks like.
           "SEO made simple" could sit on any SEO tool's page, and "Start
@@ -290,13 +219,6 @@ export default function HeroSectionsCaseStudy() {
         title="Thread Otter: lead with what you get, not how fast"
         toc="Thread Otter"
       >
-        <P>
-          Thread Otter is an AI marketing agent for founders. It watches places
-          like Reddit, X, LinkedIn and Bluesky for people who are asking for
-          something like what you sell, writes a reply in your voice, and tracks
-          which conversations turn into signups. It's for founders and small
-          teams who have a company to run and no time to hang around on Reddit.
-        </P>
         <P>
           The old headline was "Live in 5 minutes. Distribution on autopilot."
           The first line is about setup time and the second is a buzzword. The
@@ -362,81 +284,6 @@ export default function HeroSectionsCaseStudy() {
           more convincing than a promise. Thread Otter already has a free buyer
           report that works this way, so I brought it up into the hero instead
           of leaving it for later.
-        </P>
-      </Section>
-
-      {/* ------------------------------------------------------------ */}
-      <Section title="What the four had in common" toc="Patterns">
-        <P>
-          Looking at the four side by side, I did the same few things each time.
-        </P>
-        <UL className="list-decimal">
-          <li>
-            <strong className="font-medium text-white">
-              Fewer things at full volume.
-            </strong>{" "}
-            In every old hero, three or four things were shouting at once. In
-            the new ones the headline is loudest, then the main button.
-          </li>
-          <li>
-            <strong className="font-medium text-white">
-              Color with a job.
-            </strong>{" "}
-            Orange or black now marks the main action and not much else.
-          </li>
-          <li>
-            <strong className="font-medium text-white">
-              Layouts that read in a line.
-            </strong>{" "}
-            I replaced centered stacks with left-aligned or split layouts that
-            the eye can follow.
-          </li>
-          <li>
-            <strong className="font-medium text-white">
-              The headline says what you get.
-            </strong>{" "}
-            Where the real explanation was hiding in small text, I pulled it up.
-          </li>
-          <li>
-            <strong className="font-medium text-white">
-              Something to look at that shows it works.
-            </strong>{" "}
-            An install command, a row of logos, a real screenshot, an activity
-            log. Each one is different, with the same purpose.
-          </li>
-        </UL>
-        <P>
-          I changed the actual words only twice, on ByteAsk and Thread Otter,
-          where the main message was buried. On the other two the words were
-          fine and the problem was how they were shown. The companies know their
-          products better than I do, so where I could, I left their words alone
-          and changed what the page puts in front of the reader.
-        </P>
-      </Section>
-
-      {/* ------------------------------------------------------------ */}
-      <Section title="What I can't prove" toc="What I can't prove">
-        <P>
-          These are concept redesigns. I haven't tested any of them, I don't
-          have the companies' analytics, and the screenshots are from August
-          2026. If a company has changed its page since, my comparison is out of
-          date. This is a record of my thinking, not a claim about results.
-        </P>
-        <P>If I could test them, I'd start with:</P>
-        <UL className="list-decimal">
-          <li>
-            A five-second test: show each hero for five seconds, then ask "what
-            does this do, and who is it for?"
-          </li>
-          <li>Clicks on the main button, old against new.</li>
-          <li>How far people scroll before they leave.</li>
-        </UL>
-        <P>
-          I'd also check that each new hero still says clearly what the product
-          is. On a couple of these I cut text I liked to make room, and the real
-          test is whether a first-time visitor still gets it. On ByteAsk in
-          particular I'd check that people understand it's an AI agent, because
-          the new hero leans on the headline and the terminal line to say so.
         </P>
       </Section>
     </CaseStudyLayout>

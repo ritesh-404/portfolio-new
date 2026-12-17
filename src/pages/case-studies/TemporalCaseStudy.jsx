@@ -51,7 +51,15 @@ import {
 import finalVideo from "../../assets/case_study_media/temporal/temporal-comparison.mp4";
 import { UL } from "../../components/case-study/blocks";
 import CaseStudyGallery from "../../components/case-study/CaseStudyGallery";
-import { temporalDesktop1, temporalDesktop2, temporalDesktop3, temporalDesktop4, temporalDesktop5, temporalDesktop6, temporalDesktop7 } from "../../assets/hero_Section_Project_Img/temporal_ai";
+import {
+  temporalDesktop1,
+  temporalDesktop2,
+  temporalDesktop3,
+  temporalDesktop4,
+  temporalDesktop5,
+  temporalDesktop6,
+  temporalDesktop7,
+} from "../../assets/hero_Section_Project_Img/temporal_ai";
 import temporalPreview from "../../assets/images/temporal-img.webp";
 
 const PROJECT_URL =
@@ -129,13 +137,21 @@ export default function TemporalCaseStudy() {
     <CaseStudyLayout
       title="Temporal AI"
       overview="Self-initiated landing page redesign focused on helping engineers understand Temporal’s durable execution platform."
-      snapshot={[
-        { label: "Problem", text: "Engineers couldn't quickly see how Temporal handles failure; generic visuals obscured durable execution." },
-        { label: "My contribution", text: "I owned the research, information hierarchy, interface design, and technical illustrations." },
-        { label: "Approach", text: "Benchmarked seven competitors and translated workflow mechanics into a clear hero and accurate visuals." },
-        { label: "Outcome", text: "A cohesive, high-fidelity concept redesign; not user-tested, with no performance claims." },
-      ]}
-      gallery={<CaseStudyGallery label="Temporal" images={[temporalPreview, temporalDesktop1, temporalDesktop2, temporalDesktop3, temporalDesktop4, temporalDesktop5, temporalDesktop6, temporalDesktop7]} />}
+      gallery={
+        <CaseStudyGallery
+          label="Temporal"
+          images={[
+            temporalPreview,
+            temporalDesktop1,
+            temporalDesktop2,
+            temporalDesktop3,
+            temporalDesktop4,
+            temporalDesktop5,
+            temporalDesktop6,
+            temporalDesktop7,
+          ]}
+        />
+      }
     >
       <Section title="The problems">
         <P>
@@ -149,26 +165,28 @@ export default function TemporalCaseStudy() {
         </P>
         <UL>
           <li>
-            <strong className="font-medium text-white">Instant clarity:</strong>{" "}
+            <strong className="font-medium text-[#8299ff]">
+              Instant clarity:
+            </strong>{" "}
             Replaced the confusing hero dashboard with a clear value proposition
             and an animated execution flow showing code surviving failure.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Meaningful illustrations:
             </strong>{" "}
             Replaced decorative clip-art with custom graphics mapped to core
             concepts like Workflows, Activities and Event History.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Scannable navigation:
             </strong>{" "}
             Paired links with icons so people can scan visually instead of
             reading plain text labels one by one.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Consistent hierarchy:
             </strong>{" "}
             Organised features into clean bento grids and uniform cards, so
@@ -180,15 +198,11 @@ export default function TemporalCaseStudy() {
 
       <Section title="Competitor analysis">
         <P>
-          Before touching the design I went through the competitors one by one
-          and wrote down what I noticed. Seven in total:{" "}
-          <strong>
-            Cadence, Restate, Inngest, Trigger.dev, Prefect, Dagster and
-            Airflow.
-          </strong>{" "}
-          Some are direct rivals, some come from the data side, but an engineer
-          picking a tool would probably look at all of them. (Checked in August
-          2026, these pages change often.)
+          Before opening Figma I wanted to know what Temporal's landing page was
+          up against, so I went through seven other pages: Cadence, Restate,
+          Inngest, Trigger.dev, Prefect, Dagster and Airflow. Some are direct
+          rivals and some come from the data side, but an engineer comparing
+          tools might open all of them. I checked them in August 2026,
         </P>
 
         <Figure
@@ -199,7 +213,7 @@ export default function TemporalCaseStudy() {
 
         <UL className="list-decimal">
           <li>
-            <strong className="font-medium text-white">Cadence:</strong>{" "}
+            <strong className="font-medium text-[#8299ff]">Cadence:</strong>{" "}
             Temporal grew out of this project, and you can tell it's the oldest
             of the group. Go code sits right in the hero, and under it are three
             small icon cards. They name Uber and DoorDash as users. No
@@ -207,42 +221,42 @@ export default function TemporalCaseStudy() {
             page.
           </li>
           <li>
-            <strong className="font-medium text-white">Restate:</strong> Logos
-            come first, and then a diagram comparing "classic durable execution"
-            with their own approach, animated step by step. Code shows up lower,
-            with tabs for different languages. It's one of the few that explains
-            how the thing works instead of only what it does. They also have a
-            "vs Temporal" page.
+            <strong className="font-medium text-[#8299ff]">Restate:</strong>{" "}
+            Logos come first, and then a diagram comparing "classic durable
+            execution" with their own approach, animated step by step. Code
+            shows up lower, with tabs for different languages. It's one of the
+            few that explains how the thing works instead of only what it does.
+            They also have a "vs Temporal" page.
           </li>
           <li>
-            <strong className="font-medium text-white">Inngest:</strong> The
+            <strong className="font-medium text-[#8299ff]">Inngest:</strong> The
             snippet and an install command are in the hero. Further down there's
             a before/after graphic showing the tangle of queues and retries
             you'd build yourself versus one step call. Good idea. They have demo
             videos too, and another "vs Temporal" page.
           </li>
           <li>
-            <strong className="font-medium text-white">Trigger.dev:</strong>{" "}
+            <strong className="font-medium text-[#8299ff]">Trigger.dev:</strong>{" "}
             Code in the hero, a video background, and a "how it works" video.
             The page leans hard on AI agents. It also has a really long feature
             list, which is useful but makes the page heavy to scan. Yep, "vs
             Temporal" page here too.
           </li>
           <li>
-            <strong className="font-medium text-white">Prefect:</strong> The
+            <strong className="font-medium text-[#8299ff]">Prefect:</strong> The
             hero is just text and buttons. A Python snippet shows up lower,
             along with an animated run timeline and dashboard mockups. It's
             clean, but the visuals are all the product's own UI.
           </li>
           <li>
-            <strong className="font-medium text-white">Dagster:</strong> No code
-            anywhere near the top, just a collage of UI screens and big customer
-            numbers (like "14x fresher data"). It's clearly written for data
-            teams, not backend engineers. Side note: Prefect bought Dagster in
-            July 2026, and both sites say so.
+            <strong className="font-medium text-[#8299ff]">Dagster:</strong> No
+            code anywhere near the top, just a collage of UI screens and big
+            customer numbers (like "14x fresher data"). It's clearly written for
+            data teams, not backend engineers. Side note: Prefect bought Dagster
+            in July 2026, and both sites say so.
           </li>
           <li>
-            <strong className="font-medium text-white">Airflow:</strong>{" "}
+            <strong className="font-medium text-[#8299ff]">Airflow:</strong>{" "}
             Confetti and an install button. The confetti doesn't mean anything,
             it's just there. No code in the hero either.
           </li>
@@ -252,44 +266,31 @@ export default function TemporalCaseStudy() {
       {/* --------------------------------------------------------------------------------------------------- */}
 
       <Section title="What I noticed" toc="What I noticed">
-        <P>Reading them back to back, the same things kept showing up.</P>
-
         <UL>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Code is everywhere.
             </strong>{" "}
-            Five of the seven put a snippet on the homepage. Engineers trust
-            what they can read. Temporal's page had none.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Everyone is pitching agents.
             </strong>{" "}
-            Five of seven mention AI or agents in the headline or subheading.
-            When everyone says it, it stops telling them apart.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Illustrations are rare.
             </strong>{" "}
-            Most have icons, confetti or screenshots. Only Restate and Inngest
-            explain an idea with a real diagram.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Motion mostly shows the dashboard.
             </strong>{" "}
-            I found animations of the product's UI and of architecture, but none
-            that tell a story about a specific situation, like something failing
-            halfway and the system picking it back up.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Everyone is aiming at Temporal.
             </strong>{" "}
-            Four of them have a "vs Temporal" page. So Temporal is the one being
-            compared against, and its page should feel like it.
           </li>
         </UL>
       </Section>
@@ -429,35 +430,35 @@ export default function TemporalCaseStudy() {
 
         <UL className="list-decimal">
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Color-coded icons:
             </strong>{" "}
             Added meaningful icons with subtle, light colors to distinguish
             navigation options against the dark background.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Clear dropdown indicators:
             </strong>{" "}
             Added chevrons to Platform, Use Cases, and Resources to signal
             additional menu options.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Structured layout:
             </strong>{" "}
             Grouped related links into three columns with consistent spacing,
             alignment, and padding.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Visual highlights:
             </strong>{" "}
             Used subtle background highlights to draw attention to key menu
             items and improve navigation clarity.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Consistent styling:
             </strong>{" "}
             Refined typography, icon sizing, and panel contrast to create a
@@ -499,32 +500,6 @@ export default function TemporalCaseStudy() {
           afterCaption="Redesigned hero — says what Temporal is and shows it working. Static frame of the final state."
         />
 
-        <H3>What I changed</H3>
-        <P>
-          The headline now says what Temporal is: "The reliability layer for AI
-          agents and modern apps." The first line is white and the second is
-          grey, so the important part reads first. I kept the supporting copy
-          and the logo strip, because the proof was already good. The problem
-          was the order, not the content.
-        </P>
-
-        <H3>The animation</H3>
-        <P>
-          Instead of a background image, the top of the hero now shows a
-          workflow running. An AI agent calls an LLM, runs a tool, calls the LLM
-          again, and runs another tool. That last step fails (red) and then
-          recovers (green), while the "Workflow running" bar above it never
-          stops. In a few seconds a visitor sees the main idea of durable
-          execution: things fail, and the work survives.
-        </P>
-        <P>
-          I picked an agent example because that's what most people are looking
-          for right now, and the step names (call_llm, execute_tool) are ones
-          engineers will recognise. The bars are meant to animate one after
-          another, so the screenshot shows only the final frame. I handed the
-          order and timing over to the developers.
-        </P>
-
         {/* <Video src={heroAnimation} caption="…" /> */}
 
         <H3>Key improvements</H3>
@@ -558,38 +533,14 @@ export default function TemporalCaseStudy() {
           final one. This is also a self-initiated redesign, so I haven't tested
           it with real visitors.
         </P>
-      </Section>
 
-      <Section title="Illustrations">
+        <H3>Illustrations</H3>
         <P>
           This was the part of the redesign I spent the most time on. Most of
           the competitors I looked at use illustrations as decoration: icons,
           confetti, screenshots. Temporal's original ones were the same. They
           looked fine, but they didn't explain anything.
         </P>
-        <P>
-          For an audience of engineers, a drawing is only useful if it's
-          correct. A pretty diagram that gets the concept wrong is worse than no
-          diagram. So before drawing anything, I had to understand what Temporal
-          actually does. I read the docs, watched their tutorials and went
-          through the site to learn the backend concepts: workflows, activities,
-          retries, event history.
-        </P>
-
-        <H3>How I worked on each one</H3>
-        <UL>
-          <li>Write one sentence on what the illustration has to explain.</li>
-          <li>Find the simplest accurate picture of that idea.</li>
-          <li>
-            Use real names from the product (step names, states) so engineers
-            recognise them.
-          </li>
-          <li>Remove everything that doesn't help someone understand it.</li>
-          <li>
-            Keep one visual system across all of them, with the same lines,
-            colours and spacing.
-          </li>
-        </UL>
       </Section>
 
       <Section title="The workflow demo" toc="Workflow demo">
@@ -635,11 +586,14 @@ export default function TemporalCaseStudy() {
                   {String(i + 1).padStart(2, "0")}. {name}
                 </H3>
                 <P>
-                  <span className="text-white">What it has to explain:</span>{" "}
+                  <span className="text-[#8299ff]">
+                    What it has to explain:
+                  </span>{" "}
                   {explains}
                 </P>
                 <P>
-                  <span className="text-white">What I changed:</span> {change}
+                  <span className="text-[#8299ff]">What I changed:</span>{" "}
+                  {change}
                 </P>
                 <Pair before={before} after={after} alt={name} />
               </div>

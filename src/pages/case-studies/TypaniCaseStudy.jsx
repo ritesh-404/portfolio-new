@@ -49,50 +49,38 @@ export default function TypaniCaseStudy() {
     <CaseStudyLayout
       title="Typani"
       overview="Concept redesign of Typani’s landing page for AI-assisted Google review replies."
-      snapshot={[
-        { label: "Problem", text: "Visitors couldn't tell what the product did, who it served, or what to click." },
-        { label: "My contribution", text: "I owned the page audit, content hierarchy, visual design, and product demo concept." },
-        { label: "Approach", text: "Focused the first screen on one action, reduced copy, and showed the product in use." },
-        { label: "Outcome", text: "A clearer, product-led page concept; untested, so no conversion impact is claimed." },
-      ]}
-      gallery={<CaseStudyGallery label="Typani" images={[typaniPreview, typaniDesktop1, typaniDesktop2, typaniDesktop3, typaniDesktop4]} />}
+      // snapshot={[
+      //   { label: "Problem", text: "Visitors couldn't tell what the product did, who it served, or what to click." },
+      //   { label: "My contribution", text: "I owned the page audit, content hierarchy, visual design, and product demo concept." },
+      //   { label: "Approach", text: "Focused the first screen on one action, reduced copy, and showed the product in use." },
+      //   { label: "Outcome", text: "A clearer, product-led page concept; untested, so no conversion impact is claimed." },
+      // ]}
+      gallery={
+        <CaseStudyGallery
+          label="Typani"
+          images={[
+            typaniPreview,
+            typaniDesktop1,
+            typaniDesktop2,
+            typaniDesktop3,
+            typaniDesktop4,
+          ]}
+        />
+      }
     >
       {/* ------------------------------------------------------------ */}
-      <Section title="What I set out to fix" toc="The brief">
-        <P>
-          This is a concept redesign of Typani's landing page. I'm not on their
-          team and I didn't have their numbers, so everything here comes from
-          studying the page and thinking about how a first-time visitor reads
-          it.
-        </P>
-        <P>
-          The product itself is simple. It watches your Google reviews, writes a
-          reply in your voice, and you approve it with one tap. A restaurant
-          owner who lands on the page has a few seconds of patience and needs to
-          work out three things: what this does, whether it's for them, and what
-          to click. The original page made them work for all three.
-        </P>
-        <P>I set four goals and everything below follows from them:</P>
-        <UL className="list-decimal">
-          <li>Give the first screen one clear action.</li>
-          <li>Cut how much a visitor has to read before they get it.</li>
-          <li>Show the product instead of describing it.</li>
-          <li>Make the pricing choice obvious.</li>
-        </UL>
-      </Section>
-
-      {/* ------------------------------------------------------------ */}
       <Section
-        title="Reading the old page like a visitor"
+        title="Auditing the original landing page"
         toc="First impressions"
       >
         <P>
-          I scrolled the original from top to bottom and wrote down every place
-          where I got tired or lost. It didn't take long to fill the list.
+          I scrolled the original from top to bottom and wrote down every thing
+          where it made me think again or read a lot or some sort of pain while
+          going through that section
         </P>
         <UL className="list-decimal">
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               No focus on the first screen.
             </strong>{" "}
             Two pills labelled FREE sat next to a green sign-up button in the
@@ -101,26 +89,28 @@ export default function TypaniCaseStudy() {
             When everything is loud, nothing is.
           </li>
           <li>
-            <strong className="font-medium text-white">Walls of text.</strong>{" "}
+            <strong className="font-medium text-[#8299ff]">
+              Walls of text.
+            </strong>{" "}
             Most sections were a headline and a paragraph of four or five lines.
             Even the "how it works" steps were only text.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               No room to breathe.
             </strong>{" "}
             Dark and light bands were stacked right on top of each other, each
             with big type, so the page felt busy for a product that is simple.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               One idea spread over four sections.
             </strong>{" "}
             The features ran as four full-width blocks in a row, all making
             versions of the same point.
           </li>
           <li>
-            <strong className="font-medium text-white">
+            <strong className="font-medium text-[#8299ff]">
               Things in the wrong place.
             </strong>{" "}
             The demo video sat a full screen below the hero, a block of facts
@@ -131,45 +121,12 @@ export default function TypaniCaseStudy() {
       </Section>
 
       {/* ------------------------------------------------------------ */}
-      <Section title="How I worked" toc="Approach">
+      <Section title="Here's the hero section" toc="Hero section">
         <P>
-          I didn't open Figma first. I went through the page one section at a
-          time, gave each section a single job, and asked what was getting in
-          the way of that job. I used four rules:
-        </P>
-        <UL>
-          <li>
-            One job per section. If a section had two, I split it or cut one.
-          </li>
-          <li>
-            Show first, explain second. If a picture can do the work of a
-            paragraph, use the picture.
-          </li>
-          <li>
-            The main action is the loudest thing on screen. Everything else is
-            quieter.
-          </li>
-          <li>
-            Anything that pulls people away from signing up has to earn its
-            place.
-          </li>
-        </UL>
-        <P>
-          I also kept Typani's words. The copy is actually good. It's specific,
-          and it avoids lines like "we appreciate your feedback". The problem
-          was how it was laid out, so most of my work is layout, hierarchy and
-          visuals, not rewriting.
-        </P>
-      </Section>
-
-      {/* ------------------------------------------------------------ */}
-      <Section title="The first screen: one job" toc="First screen">
-        <P>
-          The old first screen was a dark block with a three-line headline in
-          two colors, a long paragraph, two big buttons, a small reassurance
-          line, and a badge on top. Up in the nav there were two more pills and
-          a third button. The headline was the loudest thing, and it was
-          shouting a sentence people can read at normal size.
+          Here almost everything is demanding attention that confuses the
+          visitor (e.g. navbar contained two buttons with same label as "FREE"
+          then there's a CTA button too then two big buttons right below a very
+          big heading and a badge right above it )
         </P>
 
         <Pair
@@ -272,10 +229,6 @@ export default function TypaniCaseStudy() {
             second path in the middle of explaining the first one.
           </li>
         </UL>
-        <P>
-          People skim. A picture of a button that says Approve gets understood
-          faster than a sentence telling you that you can approve.
-        </P>
       </Section>
 
       {/* ------------------------------------------------------------ */}
@@ -383,7 +336,7 @@ export default function TypaniCaseStudy() {
       </Section>
 
       {/* ------------------------------------------------------------ */}
-      <Section title="Making the demo look like a tool" toc="Live demo">
+      <Section title="Made the demo page look like a tool" toc="Live demo">
         <P>
           This section was already a good idea. A visitor pastes in a review and
           watches a reply get written, with no signup. It's the best proof on
@@ -502,13 +455,7 @@ export default function TypaniCaseStudy() {
             look for it. The plans and prices are the same as before.
           </li>
         </UL>
-        <P>
-          Why Pro? It's the plan where the page's promise comes true. The
-          headline says "answered while you run the business", and only Pro
-          posts replies automatically. On the other two plans the owner still
-          taps approve each time. Pointing people to Pro makes sense because
-          it's the plan that does what the headline says.
-        </P>
+       
       </Section>
 
       {/* ------------------------------------------------------------ */}
@@ -620,39 +567,11 @@ export default function TypaniCaseStudy() {
       </Section>
 
       {/* ------------------------------------------------------------ */}
-      <Section title="What I can't say yet" toc="Limits">
-        <P>
-          This is a concept. I haven't tested it and I don't have Typani's
-          analytics, so I can't say it converts better. What I can say is why I
-          think it should, and what I'd measure to find out:
-        </P>
-        <UL className="list-decimal">
-          <li>
-            How many people click the main button in the hero, compared with the
-            old page.
-          </li>
-          <li>How many press play on the video, and how far they watch.</li>
-          <li>
-            How many use the live demo, and how many of those go on to sign up.
-          </li>
-          <li>Which plan people click in the pricing section.</li>
-          <li>
-            How far down the page people get before they leave. I'd hope for
-            fewer drop-offs in the middle.
-          </li>
-        </UL>
-        <P>
-          If I ran it as an A/B test, I'd start with the top of the page. Most
-          visitors never get further than that, and it's where the old and new
-          versions differ the most.
-        </P>
-        <P>
-          One thing I'd fix before showing it to anyone: the video thumbnail is
-          a stand-in with the logo on it. I'd replace it with a real frame from
-          the demo. A true screenshot of the product tells people more than a
-          logo does.
-        </P>
-      </Section>
+      <P>
+        This is a concept. I haven't tested it and I don't have Typani's
+        analytics, so I can't say it converts better. What I can say is why I
+        think it should, and what I'd measure to find out:
+      </P>
     </CaseStudyLayout>
   );
 }

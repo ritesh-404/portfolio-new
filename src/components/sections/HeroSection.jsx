@@ -210,26 +210,25 @@ function HeroIntro({ show }) {
         </BlurIn>
 
         <div
-          className={`mt-8 space-y-7 text-[18px] leading-[1.6] tracking-[-0.01em] transition-colors duration-300 sm:text-[19px] ${bodyColor}`}
+          className={`mt-8 space-y-4 text-lg leading-[1.6] tracking-[-0.01em] transition-colors duration-300 ${bodyColor}`}
         >
           <BlurIn show={show} step={REVEAL_ORDER.about}>
             <p className="text-pretty">
-              Hey! I'm <Em>Ritesh</Em>, a{" "}
+              Hey! I'm<Em>Ritesh</Em>, a{" "}
               <Em>software product designer from Mumbai, India.</Em> I enjoy
               figuring out how things work, why they look the way they do, and
-              how they can be made better. I tend to bring a{" "}
+              how they can be made better.{" "}
               <Em>
-                strong sense of taste and a lot of care into the products I
-                design
+                I tend to bring a strong sense of taste and a lot of 🤌 care into
+                the products I design and build.
               </Em>{" "}
-              and build.
             </p>
           </BlurIn>
 
           <BlurIn show={show} step={REVEAL_ORDER.workStyle}>
             <p className="text-pretty">
-              I enjoy working with ambitious founders and{" "}
-              <Em>teams across product and web design.</Em> I'm currently{" "}
+              I would enjoy working with ambitious founders and{" "}
+              <Em>teams across product/web/brand design.</Em> I'm currently{" "}
               <Em>open to freelance projects</Em> and{" "}
               <Em>full-time opportunities.</Em>
             </p>
@@ -244,19 +243,18 @@ function HeroIntro({ show }) {
                 an experience feel special.
               </Em>{" "}
               Something as simple as the hover interactions in the Microsoft
-              Store can catch my attention. They're just so delightful. More
-              recently, I've found myself getting{" "}
-              <Em>interested in icon design</Em>, partly inspired by the Google
-              Gemini app on Android.
+              Store can catch my attention. They're just so delightful.
             </p>
           </BlurIn>
 
           <BlurIn show={show} step={REVEAL_ORDER.goal}>
             <p className="text-pretty">
               I'm still learning, building, and exploring different sides of
-              design. <Em>My goal is to grow into a design engineer</Em> who can
-              think through a problem, design a thoughtful solution, and bring
-              it to life.
+              design.{" "}
+              <Em>
+                My goal is to grow into a design engineer who can think through
+                a problem, design a thoughtful solution, and bring it to life.
+              </Em>
             </p>
           </BlurIn>
         </div>

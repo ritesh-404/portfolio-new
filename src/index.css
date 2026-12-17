@@ -72,18 +72,6 @@ body {
   border-radius: 0 !important;
 }
 
-/* ------------------------------------------ */
-/* CUSTOM TEXT SELECTION */
-
-::selection {
-  background: #0a0a0a;
-  color: #ffffff;
-}
-
-::-moz-selection {
-  background: #0a0a0a;
-  color: #ffffff;
-}
 /* ------------------------------------ */
 
 p,
