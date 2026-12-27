@@ -28,7 +28,7 @@ export default function CaseStudyGallery({ images, label }) {
         </button>
       </div>
       <div
-        className="flex snap-x snap-mandatory items-start gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="study-media-track flex snap-x snap-mandatory items-start gap-2 overflow-x-auto"
         ref={track}
       >
         {images.map((src, index) => (

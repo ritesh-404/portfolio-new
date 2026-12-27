@@ -9,6 +9,14 @@ import {
 } from "../../components/case-study/blocks";
 
 import {
+  Stats,
+  Problems,
+  Noticed,
+  Steps,
+  changes,
+} from "../../components/case-study/temporalExtras";
+
+import {
   temporalOriginalActivityImg,
   temporalOriginalBento,
   temporalOriginalCtaFooter,
@@ -111,7 +119,7 @@ const conceptIllustrations = [
   ],
   [
     "Watch demo",
-    "To make/show the users watch a demo",
+    "Encourage visitors to watch the demo.",
     "The original page treated the 'Watch demo' link like a standard text button, which is easy for people to scroll right past. Instead of using a random, meaningless graphic, I went through the actual demo video, pulled a clean frame to use as a thumbnail, and placed a clear play button right over it. Because the visual is much larger, it instantly grabs attention and encourages users to actually watch the product in action rather than ignoring a small link.",
     temporalOriginalWatchDemo,
     temporalRedesignedWatchDemo,
@@ -154,45 +162,14 @@ export default function TemporalCaseStudy() {
       }
     >
       <Section title="The problems">
+        <Stats />
         <P>
           The original temporal.io landing page lacked visual hierarchy, which
           made it hard for engineers to scan. Its outdated illustrations relied
           on generic metaphors that didn't reflect how the product actually
           works.
         </P>
-        <P>
-          The redesign fixes this with a structured, high-signal experience:
-        </P>
-        <UL>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Instant clarity:
-            </strong>{" "}
-            Replaced the confusing hero dashboard with a clear value proposition
-            and an animated execution flow showing code surviving failure.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Meaningful illustrations:
-            </strong>{" "}
-            Replaced decorative clip-art with custom graphics mapped to core
-            concepts like Workflows, Activities and Event History.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Scannable navigation:
-            </strong>{" "}
-            Paired links with icons so people can scan visually instead of
-            reading plain text labels one by one.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Consistent hierarchy:
-            </strong>{" "}
-            Organised features into clean bento grids and uniform cards, so
-            layout weight matches what matters.
-          </li>
-        </UL>
+        <Problems />
       </Section>
       {/* -------------------------------------------------------------------------------- */}
 
@@ -266,33 +243,7 @@ export default function TemporalCaseStudy() {
       {/* --------------------------------------------------------------------------------------------------- */}
 
       <Section title="What I noticed" toc="What I noticed">
-        <UL>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Code is everywhere.
-            </strong>{" "}
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Everyone is pitching agents.
-            </strong>{" "}
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Illustrations are rare.
-            </strong>{" "}
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Motion mostly shows the dashboard.
-            </strong>{" "}
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Everyone is aiming at Temporal.
-            </strong>{" "}
-          </li>
-        </UL>
+        <Noticed />
       </Section>
 
       <Section title="The gap" toc="The gap I found">
@@ -389,20 +340,7 @@ export default function TemporalCaseStudy() {
           They want to see real proof. That is why I shaped my research around a
           few clear steps:
         </P>
-        <UL>
-          <li>
-            Figuring out what backend engineers actually care about when they
-            look for reliability tools.
-          </li>
-          <li>
-            Looking at what competitors did right and wrong so I could avoid
-            their mistakes.
-          </li>
-          <li>
-            Showing people how the product actually behaves instead of hiding it
-            behind random metaphors.
-          </li>
-        </UL>
+        <Steps />
 
         <P>
           I chose to{" "}
@@ -593,7 +531,7 @@ export default function TemporalCaseStudy() {
                 </P>
                 <P>
                   <span className="text-[#8299ff]">What I changed:</span>{" "}
-                  {change}
+                  {changes[i]}
                 </P>
                 <Pair before={before} after={after} alt={name} />
               </div>

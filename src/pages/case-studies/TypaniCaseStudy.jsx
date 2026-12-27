@@ -8,7 +8,11 @@ import {
   Grid,
   Pair,
 } from "../../components/case-study/blocks";
-
+import {
+  Stats,
+  Audit,
+  Measure,
+} from "../../components/case-study/typaniExtras";
 import {
   typani_hero_section,
   typaniDesktop1,
@@ -73,62 +77,21 @@ export default function TypaniCaseStudy() {
         title="Auditing the original landing page"
         toc="First impressions"
       >
+        <Stats />
         <P>
-          I scrolled the original from top to bottom and wrote down every thing
-          where it made me think again or read a lot or some sort of pain while
-          going through that section
+          I scrolled the original from top to bottom and noted every place that
+          made me stop and think, read too much or struggle.
         </P>
-        <UL className="list-decimal">
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              No focus on the first screen.
-            </strong>{" "}
-            Two pills labelled FREE sat next to a green sign-up button in the
-            nav. Below that were a "Now live" badge and two big buttons. That's
-            six things all asking for a click before anyone has read a sentence.
-            When everything is loud, nothing is.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Walls of text.
-            </strong>{" "}
-            Most sections were a headline and a paragraph of four or five lines.
-            Even the "how it works" steps were only text.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              No room to breathe.
-            </strong>{" "}
-            Dark and light bands were stacked right on top of each other, each
-            with big type, so the page felt busy for a product that is simple.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              One idea spread over four sections.
-            </strong>{" "}
-            The features ran as four full-width blocks in a row, all making
-            versions of the same point.
-          </li>
-          <li>
-            <strong className="font-medium text-[#8299ff]">
-              Things in the wrong place.
-            </strong>{" "}
-            The demo video sat a full screen below the hero, a block of facts
-            sat between the demo and the pricing, and every FAQ answer was open
-            at once.
-          </li>
-        </UL>
+        <Audit />
       </Section>
 
       {/* ------------------------------------------------------------ */}
-      <Section title="Here's the hero section" toc="Hero section">
+      <Section title="Too much asking for attention" toc="Hero section">
         <P>
-          Here almost everything is demanding attention that confuses the
-          visitor (e.g. navbar contained two buttons with same label as "FREE"
-          then there's a CTA button too then two big buttons right below a very
-          big heading and a badge right above it )
+          The first screen had so much competing for attention that a new
+          visitor wouldn't know where to look: two “FREE” pills and a sign-up
+          button in the nav, a badge, a very large headline and two big buttons.
         </P>
-
         <Pair
           before={typaniHeroOld}
           after={typani_hero_section}
@@ -287,7 +250,7 @@ export default function TypaniCaseStudy() {
           />
           <Figure
             src={autoPilot_new}
-            alt="new"
+            alt="Redesigned autopilot card"
             caption="Redesigned: autopilot card"
           />
         </div>
@@ -455,7 +418,6 @@ export default function TypaniCaseStudy() {
             look for it. The plans and prices are the same as before.
           </li>
         </UL>
-       
       </Section>
 
       {/* ------------------------------------------------------------ */}
@@ -567,11 +529,14 @@ export default function TypaniCaseStudy() {
       </Section>
 
       {/* ------------------------------------------------------------ */}
-      <P>
-        This is a concept. I haven't tested it and I don't have Typani's
-        analytics, so I can't say it converts better. What I can say is why I
-        think it should, and what I'd measure to find out:
-      </P>
+      <Section title="What I'd measure next" toc="Next steps">
+        <P>
+          This is a concept. I haven't tested it and I don't have Typani's
+          analytics, so I can't claim it converts better. This is how I'd find
+          out:
+        </P>
+        <Measure />
+      </Section>
     </CaseStudyLayout>
   );
 }

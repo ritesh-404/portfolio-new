@@ -30,7 +30,7 @@ function WorkLink({ study, className, children, ariaLabel }) {
 function WorkItem({ study }) {
   return (
     <article className="selected-work-item">
-      <h2 className="mb-3 text-base font-geist-sans leading-[1.45] sm:text-lg md:text-xl">
+      <h2 className="mb-6 text-base font-geist-sans leading-[1.45] sm:text-lg md:text-xl">
         <WorkLink
           study={study}
           className="cursor-pointer text-neutral-500 transition-colors duration-200 hover:text-neutral-950"
@@ -61,7 +61,7 @@ function WorkItem({ study }) {
 export default function SelectedWorks() {
   return (
     <section className="w-full" aria-label="Selected work">
-      <div className="selected-works flex w-full flex-col gap-[36px]">
+      <div className="selected-works flex w-full flex-col gap-[60px]">
         {caseStudyData.map((study) => (
           <WorkItem key={study.id} study={study} />
         ))}

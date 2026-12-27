@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import HeroSection from "../components/sections/HeroSection";
 import Navbar from "../components/ui/Navbar";
+import ListeningRadio from "../components/ui/ListeningRadio";
 import gradientVideo from "../assets/videos/bg-gradient-6.mp4";
 import gradientPoster from "../assets/images/gradient-poster.png";
 
@@ -46,6 +47,7 @@ export default function HomePage() {
 
       {/* All page content scrolls together */}
       <HeroSection />
+      <ListeningRadio />
     </div>
   );
 }

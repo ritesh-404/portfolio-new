@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react";
-
+import HeroTop from "./HeroTop";
 import SelectedWorks from "../ui/SelectedWorks";
 import Button from "../ui/Button";
 
@@ -55,81 +55,6 @@ const QUOTE = PART_1 + PART_2 + PART_3;
 
 /* ------------------------------------------------------ */
 /* SMALL PIECES                                           */
-/* ------------------------------------------------------ */
-
-function QuoteMark({ flip = false, className = "" }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="4 5 16 14"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={`inline-block h-[0.85em] w-[0.95em] align-[-0.05em] text-neutral-300 ${
-        flip ? "rotate-180" : ""
-      } ${className}`}
-    >
-      <path
-        d="M6 11H10V7C10 6.73478 9.89464 6.48043 9.70711 6.29289C9.51957 6.10536 9.26522 6 9 6H6C5.73478 6 5.48043 6.10536 5.29289 6.29289C5.10536 6.48043 5 6.73478 5 7V10C5 10.2652 5.10536 10.5196 5.29289 10.7071C5.48043 10.8946 5.73478 11 6 11Z"
-        fill="currentColor"
-      />
-      <path
-        d="M10 11H6C5.73478 11 5.48043 10.8946 5.29289 10.7071C5.10536 10.5196 5 10.2652 5 10V7C5 6.73478 5.10536 6.48043 5.29289 6.29289C5.48043 6.10536 5.73478 6 6 6H9C9.26522 6 9.51957 6.10536 9.70711 6.29289C9.89464 6.48043 10 6.73478 10 7V11ZM10 11V13C10 15.667 8.667 17.333 6 18"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M15 11H19V7C19 6.73478 18.8946 6.48043 18.7071 6.29289C18.5196 6.10536 18.2652 6 18 6H15C14.7348 6 14.4804 6.10536 14.2929 6.29289C14.1054 6.48043 14 6.73478 14 7V10C14 10.2652 14.1054 10.5196 14.2929 10.7071C14.4804 10.8946 14.7348 11 15 11Z"
-        fill="currentColor"
-      />
-      <path
-        d="M19 11H15C14.7348 11 14.4804 10.8946 14.2929 10.7071C14.1054 10.5196 14 10.2652 14 10V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18C18.2652 6 18.5196 6.10536 18.7071 6.29289C18.8946 6.48043 19 6.73478 19 7V11ZM19 11V13C19 15.667 17.667 17.333 15 18"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-/* ------------------------------------------------------ */
-/* HERO QUOTE                                             */
-/* ------------------------------------------------------ */
-
-function HeroQuote({ show }) {
-  return (
-    <figure className="mx-auto pb-12 text-center pt-8">
-      <BlurIn show={show} step={REVEAL_ORDER.quote}>
-        <blockquote>
-          <h1
-            aria-label={QUOTE}
-            className="mx-auto max-w-[680px] text-balance font-geist-sans text-2xl leading-[1.15] tracking-[-0.03em] text-neutral-900 sm:text-3xl"
-          >
-            <QuoteMark flip /> {PART_1}
-            <br className="hidden sm:block" />
-            {PART_2}
-            <span className="whitespace-nowrap">
-              {PART_3} <QuoteMark />
-            </span>
-          </h1>
-        </blockquote>
-      </BlurIn>
-
-      <figcaption className="mt-5">
-        <BlurIn show={show} step={REVEAL_ORDER.signature}>
-          <span className="inline-block font-script text-4xl leading-none text-neutral-900">
-            Steve Jobs
-          </span>
-        </BlurIn>
-      </figcaption>
-    </figure>
-  );
-}
-
-/* ------------------------------------------------------ */
-/* ABOUT INTRO  (Story / TL;DR)                           */
 /* ------------------------------------------------------ */
 
 /* ------------------------------------------------------ */
@@ -201,10 +126,6 @@ function HeroIntro({ show }) {
   return (
     <ModeContext.Provider value={mode}>
       <div id="aboutSection" className="pb-8">
-        <BlurIn show={show} step={REVEAL_ORDER.photo}>
-          <img className="w-full" src={favNew} alt="Portrait of Ritesh" />
-        </BlurIn>
-
         <BlurIn show={show} step={REVEAL_ORDER.toggle} className="mt-10">
           <ViewToggle mode={mode} onChange={setMode} />
         </BlurIn>
@@ -214,13 +135,13 @@ function HeroIntro({ show }) {
         >
           <BlurIn show={show} step={REVEAL_ORDER.about}>
             <p className="text-pretty">
-              Hey! I'm<Em>Ritesh</Em>, a{" "}
+              Hey! I'm <Em>Ritesh</Em>, a{" "}
               <Em>software product designer from Mumbai, India.</Em> I enjoy
               figuring out how things work, why they look the way they do, and
               how they can be made better.{" "}
               <Em>
-                I tend to bring a strong sense of taste and a lot of 🤌 care into
-                the products I design and build.
+                I tend to bring a strong sense of taste and a lot of 🤌 care
+                into the products I design and build.
               </Em>{" "}
             </p>
           </BlurIn>
@@ -395,21 +316,24 @@ export default function HeroSection() {
   return (
     <main className="site-shell">
       <section id="heroSection" className="relative isolate pt-4">
-        {/* Quote + about */}
-        <div className="panel section-panel relative z-10 border border-neutral-950 bg-white">
-          <HeroQuote show={revealed} />
-          <HeroIntro show={revealed} />
+        <div className="panel section-panel border border-neutral-950 bg-white">
+          <BlurIn show={revealed}>
+            <HeroTop />
+          </BlurIn>
         </div>
 
-        {/* Selected works */}
-        <BlurIn id="workSection" show={revealed} step={REVEAL_ORDER.works}>
+        <BlurIn id="workSection" show={revealed} step={2}>
           <div className="panel section-panel border-x border-b border-neutral-950 bg-white">
-            <h2 className="pb-6 pt-2 text-2xl leading-none tracking-[-0.02em] text-neutral-950">
-              Selected works
+            <h2 className="pb-6 pt-2 text-2xl text-neutral-950">
+              Things I’ve made
             </h2>
             <SelectedWorks />
           </div>
         </BlurIn>
+
+        <div className="panel section-panel border-x border-b border-neutral-950 bg-white pt-8">
+          <HeroIntro show={revealed} />
+        </div>
 
         <ContactSection />
       </section>
