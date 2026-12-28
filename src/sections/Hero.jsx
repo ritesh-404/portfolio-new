@@ -1,13 +1,11 @@
-import favNew from "../../assets/images/fav-new.jpg";
+import BlurIn from "../components/BlurIn";
+import favNew from "../assets/images/fav-new.jpg";
+import { now } from "../data/profile";
 
-const now = [
-  ["Designing", "ChatGPT Highlights, a way to keep the good lines"],
-  ["Listening", "Heat Waves, Photograph and friends. Press play"],
-  ["Training", "Push, pull, legs. Six days a week"],
-];
-
-export default function HeroTop() {
+export default function Hero({ show }) {
   return (
+    <div className="panel section-panel border border-neutral-950 bg-white">
+    <BlurIn show={show}>
     <header className="pb-8 pt-6">
       <div className="flex items-center gap-5">
         <img
@@ -49,5 +47,7 @@ export default function HeroTop() {
         ))}
       </dl>
     </header>
+    </BlurIn>
+    </div>
   );
 }

@@ -1,8 +1,8 @@
 // Category options: "web", "mobile", or "experiments". The three original projects are web works.
-import temporalImage from "../assets/images/temporal-img.webp";
-import typaniImage from "../assets/images/typani-img.webp";
-import openSeoImage from "../assets/images/openseo-img.webp";
-import chatgptHighlightsImage from "../assets/images/chatgpt_highlights.webp";
+import temporalImage from "../assets/projects/temporal/thumbnail.webp";
+import typaniImage from "../assets/projects/typani/thumbnail.webp";
+import openSeoImage from "../assets/projects/hero-sections/thumbnail.webp";
+import chatgptHighlightsImage from "../assets/projects/chatgpt-highlights/thumbnail.webp";
 
 const caseStudies = [
   {

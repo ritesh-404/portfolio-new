@@ -1,0 +1,13 @@
+@theme inline {
+  --font-geist-sans: "Geist Sans", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-script: "Dynalight", cursive;
+
+  --color-page: #f6fcff;
+  --color-ink: #0a0a0a;
+  --color-portfolio-text-primary: #ffffff;
+  --color-portfolio-text-secondary: #dadada;
+  --color-portfolio-text-muted: #6e6e6e;
+  --color-portfolio-card-bg: #111111;
+  --color-portfolio-border: #ffffff1a;
+}

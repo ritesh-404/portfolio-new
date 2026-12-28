@@ -1,5 +1,6 @@
+import BlurIn from "../components/BlurIn";
 import { Link } from "wouter";
-import caseStudyData from "../../data/caseStudyCard";
+import caseStudyData from "../data/projects";
 
 function WorkLink({ study, className, children, ariaLabel }) {
   if (study.href) {
@@ -58,7 +59,7 @@ function WorkItem({ study }) {
   );
 }
 
-export default function SelectedWorks() {
+function SelectedWorks() {
   return (
     <section className="w-full" aria-label="Selected work">
       <div className="selected-works flex w-full flex-col gap-[60px]">
@@ -67,5 +68,18 @@ export default function SelectedWorks() {
         ))}
       </div>
     </section>
+  );
+}
+
+export default function Work({ show }) {
+  return (
+    <BlurIn id="workSection" show={show} step={2}>
+      <div className="panel section-panel border-x border-b border-neutral-950 bg-white">
+        <h2 className="pb-6 pt-2 text-2xl text-neutral-950">
+          Things I’ve made
+        </h2>
+        <SelectedWorks />
+      </div>
+    </BlurIn>
   );
 }

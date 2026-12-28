@@ -1,4 +1,4 @@
-import CaseStudyLayout from "../../components/case-study/CaseStudyLayout";
+import CaseStudyLayout from "./shared/CaseStudyLayout";
 import {
   Section,
   H3,
@@ -7,12 +7,12 @@ import {
   Figure,
   Grid,
   Pair,
-} from "../../components/case-study/blocks";
+} from "./shared/blocks";
 import {
   Stats,
   Audit,
   Measure,
-} from "../../components/case-study/typaniExtras";
+} from "./shared/typaniExtras";
 import {
   typani_hero_section,
   typaniDesktop1,
@@ -27,7 +27,7 @@ import {
   autoPilot_new,
   faq_new,
   footer_new,
-} from "../../assets/hero_Section_Project_Img/typani_ai";
+} from "../assets/projects/typani/gallery";
 
 import {
   faqOld,
@@ -43,9 +43,9 @@ import {
   typaniSeeInActionDemoNew,
   typaniSeeInActionDemoOld,
   typaniSixSecondsBentoOld,
-} from "../../assets/case_study_media/typani/old";
-import CaseStudyGallery from "../../components/case-study/CaseStudyGallery";
-import typaniPreview from "../../assets/images/typani-img.webp";
+} from "../assets/projects/typani/old";
+import CaseStudyGallery from "./shared/CaseStudyGallery";
+import typaniPreview from "../assets/projects/typani/thumbnail.webp";
 
 export default function TypaniCaseStudy() {
   // Previous standalone hero image: <img src={typani_hero_section} alt="Typani redesigned landing page" />
