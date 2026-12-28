@@ -10,17 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/dm-sans": "^5.3.0",
-    "@fontsource-variable/nata-sans": "^5.3.0",
-    "@fontsource-variable/pixelify-sans": "^5.3.0",
     "@fontsource/dynalight": "^5.3.0",
-    "@fontsource/geist-mono": "^5.3.0",
     "@fontsource/geist-sans": "^5.3.0",
-    "@fontsource/meie-script": "^5.3.0",
-    "@fontsource/new-rocker": "^5.3.0",
-    "@fontsource/niconne": "^5.3.0",
-    "@fontsource/nova-cut": "^5.3.0",
-    "@fontsource/special-elite": "^5.3.0",
     "@tailwindcss/vite": "^4.3.3",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
