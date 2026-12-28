@@ -78,6 +78,13 @@ export default function Navbar() {
         onClick={onClick}
       >
         {link.label}
+        {/* the hand-drawn circle */}
+        <svg viewBox="0 0 140 52" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            pathLength="1"
+            d="M22 9C52 1 112 2 130 16C146 31 112 47 70 48C32 50 3 40 5 27C7 13 40 5 80 6C108 7 134 14 136 27C137 40 104 46 66 45C36 44 12 38 10 28"
+          />
+        </svg>
       </a>
     );
   };

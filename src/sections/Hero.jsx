@@ -1,5 +1,5 @@
 import portrait from "../assets/images/fav-new.jpg";
-import plant from "../assets/vine/plant.webp";
+import HeroPlant from "../components/HeroPlant";
 
 // Fixed positions (percent) so the fireflies don't jump between renders.
 const FIREFLIES = [
@@ -10,19 +10,7 @@ const FIREFLIES = [
 export default function Hero() {
   return (
     <section id="top" className="hero">
-      <div className="hero-vine" aria-hidden="true">
-        <div className="hero-grow">
-          <div className="hero-sway">
-            <img src={plant} alt="" />
-            <div
-              className="hero-shade"
-              style={{ maskImage: `url(${plant})`, WebkitMaskImage: `url(${plant})` }}
-            >
-              <span /><span /><span /><span />
-            </div>
-          </div>
-        </div>
-      </div>
+      <HeroPlant />
 
       {FIREFLIES.map(([x, y], i) => (
         <span

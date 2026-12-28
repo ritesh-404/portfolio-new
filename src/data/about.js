@@ -1,49 +1,49 @@
 // Everything written in the About section lives here. Edit freely.
 
-export const intro = {
-  lead: "I'm a software designer and developer who likes making digital things that are thoughtful, intuitive and good to look at.",
-  chapters: [
-    {
-      title: "What I do",
-      text: "I work across product design and front-end development, using Figma, React, JavaScript and CSS to take an experience from design to working code. Independent projects and redesigns have taken me through landing pages, brand experiences and product interfaces.",
-    },
-    {
-      title: "How I work",
-      text: "Research, observe, experiment, repeat. I explore different directions and look for the simplest, most meaningful way to bring an idea to life, paying attention to the details, the decisions behind them and their effect on the final experience.",
-    },
-    {
-      title: "What I believe",
-      text: "Good design does more than look good. It communicates clearly, solves real problems and feels effortless. I'm especially drawn to AI, creativity and productivity, where there's room to rethink how people use technology.",
-    },
+export const letter = {
+  greeting: "Hi, I’m Ritesh.",
+  paragraphs: [
+    "I design software and I build it too. Usually I start in Figma, then move to React, JavaScript and CSS until the real thing behaves the way I drew it.",
+    "So far that has meant my own projects and redesigns: landing pages, brand sites and product screens. I look around first, try a few directions, and keep the simplest one that still makes sense.",
+    "I care how things look. I care more that you can use them without stopping to think. And if something could work a little better, I’m probably still turning it over at night.",
   ],
-  signOff:
-    "By day, I design and build digital experiences. By night, I'm probably still thinking about how to make something work a little better.",
 };
+
+export const notes = [
+  ["Based in", "Mumbai"],
+  ["Tools", "Figma, React, JavaScript, CSS"],
+  ["Curious about", "AI, creativity and productivity"],
+  ["Designing", "ChatGPT Highlights, a way to keep the good lines"],
+  ["Training", "Push, pull, legs, six days a week"],
+];
 
 export const guavaTree = {
   story: [
-    "As a kid, my hobby was growing flowers, plants and trees. I loved watching a seed turn into something big just because I kept watering it. I planted so, so many of them.",
-    "Eight years ago I planted a guava tree and looked after it for three. When it was small, I was its full-time bodyguard against goats. Then my family moved to Mumbai, my cousins took over for a few years, and eventually it was big enough to need nobody.",
-    "Now it fruits, and I keep hearing how sweet the guavas are.",
+    "As a kid I was always growing something: flowers, plants, trees. I loved that a seed could turn into something big just because I kept watering it.",
+    "Eight years ago I planted a guava tree. It gives fruit now, and people keep telling me how sweet the guavas are. I haven’t been back to the village, so I’m taking their word for it.",
   ],
-  stats: [
-    ["Planted", "8 years ago"],
-    ["Goats defeated", "All of them, so far"],
-    ["Family reviews", "So, so sweet"],
-    ["Guavas tasted by me", "0. I haven't been back to the village"],
+  timeline: [
+    ["8 years ago", "I planted it."],
+    ["For 3 years", "I looked after it and kept the goats off."],
+    ["After we moved", "My cousins took over in the village."],
+    ["Today", "It’s big, it fruits and it needs nobody."],
   ],
 };
 
-export const rightNow = [
-  ["Designing", "ChatGPT Highlights, a way to keep the good lines"],
-  ["Training", "Push, pull, legs. Six days a week"],
+// Spine colours and heights for the bookshelf, in the same order as the books.
+export const spines = [
+  ["#e8542f", 264],
+  ["#1f6f54", 236],
+  ["#f2b632", 214],
+  ["#14140f", 226],
+  ["#5b3a8e", 252],
 ];
 
 export const shelves = [
   {
     id: "books",
     label: "Books",
-    note: "Read under warm lamp light, usually well past the hour I promised to sleep.",
+    note: "Mostly read at bedtime, in warm lamp light.",
     items: [
       "The Subtle Art of Not Giving a F*ck",
       "The Courage to Be Disliked",
@@ -55,7 +55,7 @@ export const shelves = [
   {
     id: "animated",
     label: "Animated films",
-    note: "I was supposed to grow out of these. The plan has not worked.",
+    note: "I’ve loved these since I was a kid and I still do.",
     recent: ["Swapped", "Hoppers", "Zootopia 2", "The Bad Guys 2"],
     items: [
       "Coco", "The Wild Robot", "Wish Dragon", "The Bad Guys", "Moana", "Moana 2",
@@ -68,7 +68,7 @@ export const shelves = [
   {
     id: "series",
     label: "Short series",
-    note: "“Short” is how I justify starting one at night.",
+    note: "The short series I’ve watched.",
     items: ["The Night Of", "The Night Agent", "The Lincoln Lawyer"],
   },
   {

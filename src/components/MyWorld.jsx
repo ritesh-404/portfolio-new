@@ -15,7 +15,7 @@ export default function MyWorld() {
         className="dive"
         onClick={() => dialog.current.showModal()}
       >
-        Dive into my world →
+        See everything I’ve watched
       </button>
 
       <dialog
@@ -27,7 +27,7 @@ export default function MyWorld() {
       >
         <div className="world-inside">
           <div className="world-top">
-            <h3 id="world-title">The archive of questionable bedtimes</h3>
+            <h3 id="world-title">What I’ve read and watched</h3>
             <button type="button" onClick={() => dialog.current.close()}>
               Close
             </button>
@@ -66,7 +66,7 @@ export default function MyWorld() {
           </ul>
 
           <p className="world-foot">
-            More will appear as my memory returns them.
+            I’ll add more as I remember them.
           </p>
         </div>
       </dialog>

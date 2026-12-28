@@ -1,43 +1,30 @@
 import MyWorld from "../components/MyWorld";
-import { guavaTree, intro, rightNow } from "../data/about";
+import Radio from "../components/Radio";
+import { guavaTree, letter, notes, shelves, spines } from "../data/about";
 import guava from "../assets/vine/guava.webp";
+
+const books = shelves.find((s) => s.id === "books").items;
+const films = shelves.find((s) => s.id === "animated").recent;
 
 export default function About() {
   return (
     <section id="aboutSection" className="about">
       <header className="section-head">
-        <p className="script">field notes on a human</p>
+        <p className="script">a bit about the person</p>
         <h2>About me</h2>
       </header>
 
-      <div className="about-intro">
-        <p className="about-lead">{intro.lead}</p>
-        <div className="chapters">
-          {intro.chapters.map(({ title, text }) => (
-            <div key={title}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </div>
-          ))}
-        </div>
-        <p className="sign-off">{intro.signOff}</p>
-      </div>
-
-      <header className="section-head">
-        <p className="script">the specimen, up close</p>
-        <h2>The person behind the pixels</h2>
-      </header>
-
-      <div className="specimens">
-        <article className="card tree-card">
-          <small>Specimen 01 · Childhood</small>
-          <h3>I raised a guava tree. We have not been properly introduced since.</h3>
-          <img src={guava} alt="Engraving of a guava on its branch" loading="lazy" />
-          {guavaTree.story.map((text) => (
-            <p key={text}>{text}</p>
-          ))}
+      <div className="journal">
+        <article className="card letter">
+          <div>
+            <h3 className="script">{letter.greeting}</h3>
+            {letter.paragraphs.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+            <p className="script signature">Ritesh</p>
+          </div>
           <dl>
-            {guavaTree.stats.map(([label, value]) => (
+            {notes.map(([label, value]) => (
               <div key={label}>
                 <dt>{label}</dt>
                 <dd>{value}</dd>
@@ -46,38 +33,51 @@ export default function About() {
           </dl>
         </article>
 
-        <article className="card lamp-card">
-          <small>Specimen 02 · Nocturnal habits</small>
-          <h3>One warm lamp, one book, several hours</h3>
-          <p>
-            At bedtime I often read in warm lamp light, sometimes for hours. The
-            word “bedtime” is doing very little work here.
-          </p>
+        <article className="card tree-card">
+          <img src={guava} alt="Engraving of a guava on its branch" loading="lazy" />
+          <div>
+            <h3>I grew a guava tree I’ve never tasted</h3>
+            {guavaTree.story.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+          </div>
+          <ol className="timeline">
+            {guavaTree.timeline.map(([when, what]) => (
+              <li key={when}>
+                <strong>{when}</strong>
+                <span>{what}</span>
+              </li>
+            ))}
+          </ol>
         </article>
 
-        <article className="card">
-          <small>Specimen 03 · Screen behaviour</small>
-          <h3>Still crazy about cartoons</h3>
+        <article className="card shelf-card">
+          <h3>I read before I sleep</h3>
+          <p>One warm lamp and one book, sometimes for hours.</p>
+          <ul className="shelf">
+            {books.map((title, i) => (
+              <li key={title} style={{ background: spines[i][0], height: spines[i][1] }}>
+                <span>{title}</span>
+              </li>
+            ))}
+          </ul>
+        </article>
+
+        <article className="card ticket-card">
+          <h3>The movies I never outgrew</h3>
           <p>
-            I have loved Disney and Pixar style animated films since childhood,
-            and I see no reason to stop. There is also a healthy amount of anime
-            and short series.
+            I’ve loved animated films since I was a kid. These are the ones I
+            watched most recently.
           </p>
+          <ul className="tickets">
+            {films.map((title) => (
+              <li key={title}>{title}</li>
+            ))}
+          </ul>
           <MyWorld />
         </article>
 
-        <article className="card">
-          <small>Current conditions</small>
-          <h3>Right now</h3>
-          <dl>
-            {rightNow.map(([label, value]) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>{value}</dd>
-              </div>
-            ))}
-          </dl>
-        </article>
+        <Radio />
       </div>
     </section>
   );
