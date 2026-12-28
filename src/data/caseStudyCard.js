@@ -40,3 +40,5 @@ const caseStudies = [
 ];
 
 export default caseStudies;
+
+// this is caseStudyCard.js 

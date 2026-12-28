@@ -11,6 +11,8 @@ import "@fontsource/dynalight/400.css";
 // import "@fontsource/new-rocker/400.css";
 // import "@fontsource/special-elite/400.css";
 // import "@fontsource/nova-cut/400.css";
+import "@fontsource/geist-mono";
+
 import App from "./App.jsx";
 
 createRoot(document.getElementById("root")).render(
