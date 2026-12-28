@@ -3,8 +3,6 @@ import HeroTop from "./HeroTop";
 import SelectedWorks from "../ui/SelectedWorks";
 import Button from "../ui/Button";
 
-import favNew from "../../assets/images/fav-new.jpg";
-import envelopeIcon from "../../assets/icons/Envelope.svg";
 import twitterIcon from "../../assets/icons/twitter.svg";
 import linkedinIcon from "../../assets/icons/linkedin.svg";
 import githubIcon from "../../assets/icons/github.svg";
@@ -16,15 +14,11 @@ import githubIcon from "../../assets/icons/github.svg";
 // Order everything appears in on load.
 // To reorder the page, just change these numbers.
 const REVEAL_ORDER = {
-  quote: 0,
-  signature: 1,
-  photo: 2,
   toggle: 3,
   about: 4,
   workStyle: 5,
   journey: 6,
   goal: 7,
-  works: 8,
 };
 
 const STEP_MS = 140; // gap between one block starting and the next
@@ -41,21 +35,6 @@ function BlurIn({ id, show, step = 0, className = "", children }) {
     </div>
   );
 }
-
-/* ------------------------------------------------------ */
-/* QUOTE TEXT                                             */
-/* ------------------------------------------------------ */
-
-// Split where the layout needs it: a line break after the first
-// sentence, and the closing mark glued to the last word.
-const PART_1 = "Design is not just what it looks like and feels like. ";
-const PART_2 = "Design is how it ";
-const PART_3 = "works.";
-const QUOTE = PART_1 + PART_2 + PART_3;
-
-/* ------------------------------------------------------ */
-/* SMALL PIECES                                           */
-/* ------------------------------------------------------ */
 
 /* ------------------------------------------------------ */
 /* STORY / TL;DR                                          */
@@ -231,9 +210,9 @@ function EnvelopeIcon() {
       viewBox="0 0 24 24"
       fill="none"
       stroke="#000000"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
     >
       <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
       <path d="M16 12v1.5a2.5 2.5 0 0 0 5 0v-1.5a9 9 0 1 0 -5.5 8.28" />
@@ -303,10 +282,6 @@ function ContactSection() {
 /* ------------------------------------------------------ */
 /* HERO SECTION                                           */
 /* ------------------------------------------------------ */
-
-/* Page flow:
-   1. everything blurs in on load, one block after another
-   2. order: quote, signature, photo, toggle, about, works (see REVEAL_ORDER) */
 
 export default function HeroSection() {
   const [revealed, setRevealed] = useState(false);

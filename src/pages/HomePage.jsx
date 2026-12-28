@@ -1,5 +1,3 @@
-import { useEffect, useRef, useState } from "react";
-
 import HeroSection from "../components/sections/HeroSection";
 import Navbar from "../components/ui/Navbar";
 

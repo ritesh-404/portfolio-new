@@ -70,9 +70,6 @@ import {
 } from "../../assets/hero_Section_Project_Img/temporal_ai";
 import temporalPreview from "../../assets/images/temporal-img.webp";
 
-const PROJECT_URL =
-  "https://hvwdoouwqyukyonadjse.supabase.co/storage/v1/object/public/case-studies";
-
 /* [name, what it has to explain, what I changed, before, after] */
 const conceptIllustrations = [
   [
