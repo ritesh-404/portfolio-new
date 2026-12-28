@@ -1,0 +1,75 @@
+/* GLOBAL RESET */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: clip;
+  background: var(--color-page);
+  color: var(--color-ink);
+  /* font-family: var(--font-inter); */
+  font-family: var(--font-geist-sans);
+  font-size: 16px;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+}
+/* ------------------------------------ */
+/* CUSTOM SCROLLBAR - BOXY & SHARP */
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #0a0a0a var(--color-page);
+}
+
+.study-media-track {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none;
+}
+
+.study-media-track::-webkit-scrollbar {
+  display: none !important;
+  width: 0;
+  height: 0;
+}
+
+/* WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-page);
+  border: 1px solid #0a0a0a;
+  border-radius: 0 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0a0a0a;
+  border: 1px solid #0a0a0a;
+  border-radius: 0 !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--color-page);
+  border-radius: 0 !important;
+}
+
+/* ------------------------------------ */
+
+p,
+li {
+  text-wrap: pretty;
+}

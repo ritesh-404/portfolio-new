@@ -1,15 +1,15 @@
-import CaseStudyLayout from "../../components/case-study/CaseStudyLayout";
-import { Section, H3, P, UL, Pair } from "../../components/case-study/blocks";
+import CaseStudyLayout from "./shared/CaseStudyLayout";
+import { Section, H3, P, UL, Pair } from "./shared/blocks";
 
-import byteAskOld from "../../assets/case_study_media/hero_sections_case_study/byteAsk_old.webp";
-import hyperProbeOld from "../../assets/case_study_media/hero_sections_case_study/hyperProbe_old.webp";
-import openSeoOld from "../../assets/case_study_media/hero_sections_case_study/OpenSEO_old.webp";
-import threadOtterOld from "../../assets/case_study_media/hero_sections_case_study/threadOtter_old.webp";
+import byteAskOld from "../assets/projects/hero-sections/old/byteAsk_old.webp";
+import hyperProbeOld from "../assets/projects/hero-sections/old/hyperProbe_old.webp";
+import openSeoOld from "../assets/projects/hero-sections/old/OpenSEO_old.webp";
+import threadOtterOld from "../assets/projects/hero-sections/old/threadOtter_old.webp";
 
-import byteAskNew from "../../assets/new_portfolio/byte-ask_newPortfolio.webp";
-import hyperProbeNew from "../../assets/new_portfolio/hyperProbe_newPortfolio.webp";
-import openSeoNew from "../../assets/new_portfolio/openseo_newPortfolio.webp";
-import threadOtterNew from "../../assets/new_portfolio/thread_otter_newPortfolio.webp";
+import byteAskNew from "../assets/projects/hero-sections/new/byte-ask_newPortfolio.webp";
+import hyperProbeNew from "../assets/projects/hero-sections/new/hyperProbe_newPortfolio.webp";
+import openSeoNew from "../assets/projects/hero-sections/new/openseo_newPortfolio.webp";
+import threadOtterNew from "../assets/projects/hero-sections/new/thread_otter_newPortfolio.webp";
 
 export default function HeroSectionsCaseStudy() {
   return (

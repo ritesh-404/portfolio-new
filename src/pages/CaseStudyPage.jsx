@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { useParams } from "wouter";
 
-import { caseStudyPages } from "./case-studies";
+import { caseStudyPages } from "../case-studies";
 import NotFoundPage from "./NotFoundPage";
 
 export default function CaseStudyPage() {

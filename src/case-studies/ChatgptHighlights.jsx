@@ -1,9 +1,9 @@
-import CaseStudyLayout from "../../components/case-study/CaseStudyLayout";
-import StudyMediaRow from "../../components/case-study/StudyMediaRow";
-import { Section, H3, P, UL } from "../../components/case-study/blocks";
+import CaseStudyLayout from "./shared/CaseStudyLayout";
+import StudyMediaRow from "./shared/StudyMediaRow";
+import { Section, H3, P, UL } from "./shared/blocks";
 
 const assets = import.meta.glob(
-  "../../assets/case_study_media/chatgpt_highlights/**/*.{webp,png}",
+  "../assets/projects/chatgpt-highlights/**/*.{webp,png}",
   { eager: true, import: "default" },
 );
 function media(folder, captions) {
@@ -50,7 +50,7 @@ const story = media("problem_statement_img", [
 const proofs = media("problem_proofs", []);
 const forum = media("forum_posts", []);
 const videos = import.meta.glob(
-  "../../assets/case_study_media/chatgpt_highlights/videos/*.mp4",
+  "../assets/projects/chatgpt-highlights/videos/*.mp4",
   { eager: true, import: "default" },
 );
 

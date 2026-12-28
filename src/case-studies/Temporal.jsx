@@ -1,4 +1,4 @@
-import CaseStudyLayout from "../../components/case-study/CaseStudyLayout";
+import CaseStudyLayout from "./shared/CaseStudyLayout";
 import {
   Section,
   H3,
@@ -6,7 +6,7 @@ import {
   Figure,
   Video,
   Pair,
-} from "../../components/case-study/blocks";
+} from "./shared/blocks";
 
 import {
   Stats,
@@ -14,7 +14,7 @@ import {
   Noticed,
   Steps,
   changes,
-} from "../../components/case-study/temporalExtras";
+} from "./shared/temporalExtras";
 
 import {
   temporalOriginalActivityImg,
@@ -35,7 +35,7 @@ import {
   originalNav,
   moodboard,
   competitors,
-} from "../../assets/case_study_media/temporal/original";
+} from "../assets/projects/temporal/case-study/original";
 
 import {
   temporalRedesignedActivityImg,
@@ -54,11 +54,11 @@ import {
   temporalRedesignedWatchDemo,
   temporalRedesignedWorkflowDemo,
   redesignedNav,
-} from "../../assets/case_study_media/temporal/redesigned";
+} from "../assets/projects/temporal/case-study/redesigned";
 
-import finalVideo from "../../assets/case_study_media/temporal/temporal-comparison.mp4";
-import { UL } from "../../components/case-study/blocks";
-import CaseStudyGallery from "../../components/case-study/CaseStudyGallery";
+import finalVideo from "../assets/projects/temporal/case-study/temporal-comparison.mp4";
+import { UL } from "./shared/blocks";
+import CaseStudyGallery from "./shared/CaseStudyGallery";
 import {
   temporalDesktop1,
   temporalDesktop2,
@@ -67,11 +67,8 @@ import {
   temporalDesktop5,
   temporalDesktop6,
   temporalDesktop7,
-} from "../../assets/hero_Section_Project_Img/temporal_ai";
-import temporalPreview from "../../assets/images/temporal-img.webp";
-
-const PROJECT_URL =
-  "https://hvwdoouwqyukyonadjse.supabase.co/storage/v1/object/public/case-studies";
+} from "../assets/projects/temporal/gallery";
+import temporalPreview from "../assets/projects/temporal/thumbnail.webp";
 
 /* [name, what it has to explain, what I changed, before, after] */
 const conceptIllustrations = [

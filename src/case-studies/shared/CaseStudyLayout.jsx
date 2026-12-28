@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import BackLinkBtn from "../ui/BackLinkBtn";
+import BackLinkBtn from "../../components/BackLinkBtn";
 import { MediaFrame } from "./blocks";
 
 /**
