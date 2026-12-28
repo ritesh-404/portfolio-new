@@ -2,6 +2,4 @@
 
 @import "./styles/theme.css";
 @import "./styles/base.css";
-@import "./styles/layout.css";
-@import "./styles/sections.css";
-@import "./styles/animations.css";
+@import "./styles/garden.css" layer(components);

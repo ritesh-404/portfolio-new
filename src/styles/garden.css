@@ -1,0 +1,140 @@
+/* HOME PAGE: the vine, the branches, the field notes and the flower. */
+
+.garden {
+  --blue: #0041f5;
+  --paper: #fbf5e6;
+  --ink: #14140f;
+  background: var(--blue);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+.garden .script { font-family: var(--font-script); font-size: 2rem; line-height: 1.2; }
+.garden section[id] { scroll-margin-top: 4rem; }
+
+/* NAVIGATION */
+.nav { position: fixed; inset: 0 0 auto; z-index: 50; padding: 18px 5%; text-transform: uppercase; transition: background 0.25s; }
+.nav.is-solid { background: #0041f5ee; }
+.nav nav { display: flex; justify-content: flex-end; gap: clamp(24px, 7vw, 140px); padding-right: 6%; }
+.nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.nav-toggle { display: none; margin-left: auto; text-transform: uppercase; cursor: pointer; }
+
+/* HERO */
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 640px; overflow: hidden; }
+/* Same crop as the preview: the plant is bigger than the screen. */
+.hero-vine { position: absolute; width: 97.7svh; min-width: 625px; aspect-ratio: 1124 / 1879; left: max(-28.7svh, -184px); top: -22.6svh; pointer-events: none; }
+.hero-grow, .hero-sway, .hero-vine img, .hero-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-grow { animation: grow 2.6s cubic-bezier(0.45, 0, 0.2, 1) both; }
+.hero-sway { transform-origin: 57% 97%; animation: sway 8s ease-in-out infinite alternate; }
+.hero-shade { overflow: hidden; mask-size: 100% 100%; -webkit-mask-size: 100% 100%; }
+.hero-shade span { position: absolute; width: 36%; aspect-ratio: 1; border-radius: 50% !important; background: radial-gradient(#001a0099, #001a0000 70%); animation: drift 7s ease-in-out infinite alternate; }
+.hero-shade span:nth-child(1) { left: 15%; top: 12%; }
+.hero-shade span:nth-child(2) { left: 55%; top: 26%; animation-duration: 9s; }
+.hero-shade span:nth-child(3) { left: 30%; top: 45%; animation-duration: 6s; }
+.hero-shade span:nth-child(4) { left: 5%; top: 32%; animation-duration: 11s; }
+.garden .firefly { position: absolute; width: 6px; height: 6px; border-radius: 50% !important; background: #eaff70; box-shadow: 0 0 12px 5px #eaff7088; pointer-events: none; animation: firefly 6s ease-in-out infinite; }
+.hero-intro { position: absolute; left: 50%; right: 3%; top: 50%; transform: translateY(-46%); text-align: center; text-transform: uppercase; font-size: clamp(14px, 1.1vw, 22px); line-height: 1.6; }
+.hero-intro p, .hero-intro h1 { max-width: 34em; margin: 1.3em auto 0; }
+.garden .hero-photo { display: block; width: clamp(110px, 10vw, 188px); aspect-ratio: 1; object-fit: cover; margin: 0 auto; padding: 10px; border: 2px solid #fff; border-radius: 14px !important; filter: sepia(1) hue-rotate(175deg) saturate(1.6); }
+.hero-more { display: inline-block; margin-top: 1.4em; }
+
+/* SECTION HEADINGS */
+.section-head { text-align: center; padding: 96px 20px 40px; }
+.section-head h2, .contact h2 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; }
+
+/* WORK: a stem down the middle, a fruit branch per project */
+.vine-list { background: center top / 190px auto repeat-y; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.vine-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; column-gap: 40px; min-height: 480px; }
+.branch { width: min(100%, 440px); justify-self: start; transform-origin: 6% 56%; transition: transform 0.6s cubic-bezier(0.3, 2, 0.5, 1); }
+.project-card { grid-row: 1; grid-column: 1; justify-self: end; max-width: 460px; background: var(--paper); color: var(--ink); padding: 14px 14px 22px; box-shadow: 10px 10px 0 #001a66; transition: transform 0.25s; }
+.branch { grid-row: 1; grid-column: 2; }
+.project-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.project-card h3 { margin-top: 14px; font-size: 1.5rem; }
+.project-card span { display: inline-block; margin-top: 12px; text-decoration: underline; text-underline-offset: 4px; }
+.vine-row:nth-child(even) .project-card { grid-column: 2; justify-self: start; }
+.vine-row:nth-child(even) .branch { grid-column: 1; justify-self: end; transform: scaleX(-1); }
+.vine-row:hover .project-card, .vine-row:focus-visible .project-card { transform: translateY(-6px); }
+.vine-row:hover .branch { transform: rotate(4deg); }
+.vine-row:nth-child(even):hover .branch { transform: scaleX(-1) rotate(4deg); }
+
+/* ABOUT */
+.about { padding-bottom: 96px; }
+.about-intro { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.about-lead { font-size: clamp(1.5rem, 3vw, 2.5rem); line-height: 1.3; letter-spacing: -0.02em; text-align: center; max-width: 28em; margin: 0 auto; }
+.chapters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 56px; }
+.chapters > div { border-top: 1px solid #ffffff88; padding-top: 16px; }
+.chapters h3 { font-family: var(--font-script); font-size: 2rem; margin-bottom: 8px; }
+.sign-off { margin: 56px auto 0; max-width: 30em; text-align: center; font-size: 1.25rem; }
+.specimens { max-width: 1120px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
+.card { background: var(--paper); color: var(--ink); padding: 28px; box-shadow: 10px 10px 0 #001a66; }
+.card small { text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.65; }
+.card h3 { font-size: 1.6rem; line-height: 1.2; margin: 8px 0 14px; }
+.card p + p { margin-top: 12px; }
+.card dl { margin-top: 18px; }
+.card dl > div { display: flex; justify-content: space-between; gap: 20px; border-top: 1px dashed #14140f66; padding: 9px 0; }
+.card dd { text-align: right; }
+.tree-card { grid-row: span 3; }
+.tree-card img { width: min(100%, 340px); margin: 0 auto 12px; }
+.lamp-card { background: radial-gradient(circle at 85% 0%, #ffd27a, var(--paper) 70%); }
+.dive, .contact-actions > * { display: inline-block; cursor: pointer; border: 1px solid currentColor; padding: 12px 22px; font-weight: 500; }
+.dive { margin-top: 18px; background: var(--ink); color: var(--paper); }
+
+/* MY WORLD POP-UP */
+.world { margin: auto; width: min(760px, calc(100% - 24px)); max-height: 85vh; background: var(--paper); color: var(--ink); border: 0; }
+.world::backdrop { background: #000a33cc; }
+.world-inside { padding: 28px; }
+.world-top { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.world-top h3 { font-size: 1.5rem; }
+.world button { cursor: pointer; border: 1px solid var(--ink); padding: 6px 14px; }
+.world-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.world-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.garden .world-note { margin: 18px 0; }
+.world h4 { font-weight: 600; margin: 18px 0 6px; }
+.world ul { columns: 2 240px; column-gap: 32px; }
+.world li { break-inside: avoid; border-bottom: 1px dashed #14140f55; padding: 8px 0; }
+.world-foot { margin-top: 20px; opacity: 0.65; }
+
+/* CONTACT: the end of the vine */
+.contact { text-align: center; padding: 0 20px 80px; }
+.contact-stem { width: 190px; margin: 0 auto; }
+.flower { position: relative; width: 240px; aspect-ratio: 512 / 670; margin: -30px auto 8px; }
+.flower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 0.7s; }
+.flower img:nth-child(1) { opacity: 1; }
+.flower.is-open img:nth-child(1) { opacity: 0; transition-delay: 0.5s; }
+.flower.is-open img:nth-child(2) { animation: half 1.8s 0.4s both; }
+.flower.is-open img:nth-child(3) { opacity: 1; transition-delay: 1.6s; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 28px; }
+.contact-actions a { background: #fff; color: var(--blue); }
+.socials { display: flex; justify-content: center; gap: 28px; margin-top: 28px; text-decoration: underline; text-underline-offset: 4px; }
+
+@keyframes grow { from { clip-path: inset(100% -10% -5% -10%); } to { clip-path: inset(-5% -10% -5% -10%); } }
+@keyframes sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg); } }
+@keyframes drift { to { transform: translate(35%, 25%); } }
+@keyframes firefly { 0%, 100% { opacity: 0.1; transform: translate(0, 0); } 50% { opacity: 1; transform: translate(24px, -34px); } }
+@keyframes half { 0%, 100% { opacity: 0; } 30%, 70% { opacity: 1; } }
+
+/* PHONES AND SMALL TABLETS */
+@media (max-width: 860px) {
+  .nav-toggle { display: block; }
+  .nav nav { display: none; flex-direction: column; align-items: flex-end; gap: 16px; padding: 16px 0 4px; }
+  .nav nav.is-open { display: flex; }
+
+  .hero { height: auto; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; }
+  .hero-vine { width: 120vw; min-width: 0; left: -28vw; top: -30vw; mask-image: linear-gradient(#000 50%, #0000 61%); -webkit-mask-image: linear-gradient(#000 50%, #0000 61%); }
+  .hero-intro { position: relative; inset: auto; transform: none; padding: 92vw 20px 48px; text-shadow: 0 1px 8px #0041f5; }
+
+  .vine-list { background-position: -60px top; background-size: 150px auto; padding: 0 16px 0 56px; }
+  .vine-row { display: block; min-height: 0; padding-bottom: 56px; }
+  .branch, .vine-row:nth-child(even) .branch { width: 70%; transform: none; margin: 0 0 8px -30px; }
+  .vine-row:hover .branch, .vine-row:nth-child(even):hover .branch { transform: none; }
+
+  .chapters, .specimens { grid-template-columns: 1fr; }
+  .tree-card { grid-row: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garden *, .garden *::before { animation: none !important; transition: none !important; }
+  .garden .firefly { display: none; }
+  .flower img:nth-child(1), .flower img:nth-child(2) { opacity: 0 !important; }
+  .flower img:nth-child(3) { opacity: 1 !important; }
+}

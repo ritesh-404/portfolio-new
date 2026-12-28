@@ -7,6 +7,7 @@ import chatgptHighlightsImage from "../assets/projects/chatgpt-highlights/thumbn
 const caseStudies = [
   {
     id: "chatgptHighlights",
+    fruit: "guava",
     category: "web",
     label: "ChatGPT Highlights",
     image: chatgptHighlightsImage,
@@ -15,6 +16,7 @@ const caseStudies = [
   },
   {
     id: "temporal",
+    fruit: "pomegranate",
     category: "web",
     label: "Temporal AI",
     image: temporalImage,
@@ -23,6 +25,7 @@ const caseStudies = [
   },
   {
     id: "typani",
+    fruit: "fig",
     category: "web",
     label: "Typani AI",
     image: typaniImage,
@@ -31,6 +34,7 @@ const caseStudies = [
   },
   {
     id: "heroSections",
+    fruit: "plum",
     category: "web",
     label: "Hero sections",
     image: openSeoImage,

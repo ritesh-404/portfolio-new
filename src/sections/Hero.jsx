@@ -1,53 +1,60 @@
-import BlurIn from "../components/BlurIn";
-import favNew from "../assets/images/fav-new.jpg";
-import { now } from "../data/profile";
+import portrait from "../assets/images/fav-new.jpg";
+import plant from "../assets/vine/plant.webp";
 
-export default function Hero({ show }) {
+// Fixed positions (percent) so the fireflies don't jump between renders.
+const FIREFLIES = [
+  [8, 30], [22, 62], [31, 18], [14, 78], [27, 44], [5, 55],
+  [35, 70], [19, 12], [30, 88], [11, 41], [38, 34], [24, 27],
+];
+
+export default function Hero() {
   return (
-    <div className="panel section-panel border border-neutral-950 bg-white">
-    <BlurIn show={show}>
-    <header className="pb-8 pt-6">
-      <div className="flex items-center gap-5">
-        <img
-          src={favNew}
-          alt="Portrait of Ritesh"
-          className="h-28 w-28 shrink-0 -rotate-3 border border-neutral-950 object-cover shadow-[6px_6px_0_#c8aaff] transition-transform duration-300 hover:rotate-3 sm:h-36 sm:w-36"
-        />
-        <div>
-          <p className="font-script text-3xl leading-none text-[#7c4dff]">
-            hey, I’m
-          </p>
-          <h1 className="text-4xl tracking-[-0.03em] text-neutral-950">
-            Ritesh
-          </h1>
-          <p className="mt-1 text-sm text-neutral-500">Mumbai, India</p>
+    <section id="top" className="hero">
+      <div className="hero-vine" aria-hidden="true">
+        <div className="hero-grow">
+          <div className="hero-sway">
+            <img src={plant} alt="" />
+            <div
+              className="hero-shade"
+              style={{ maskImage: `url(${plant})`, WebkitMaskImage: `url(${plant})` }}
+            >
+              <span /><span /><span /><span />
+            </div>
+          </div>
         </div>
       </div>
 
-      <p className="mt-8 text-2xl leading-snug tracking-[-0.02em] text-neutral-950">
-        I design interfaces and then{" "}
-        <span className="bg-[linear-gradient(transparent_60%,#c8aaff_60%)]">
-          build them
-        </span>
-        , mostly for startup founders.
-      </p>
+      {FIREFLIES.map(([x, y], i) => (
+        <span
+          key={i}
+          aria-hidden="true"
+          className="firefly"
+          style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${-i * 0.9}s` }}
+        />
+      ))}
 
-      <p className="mt-8 font-script text-3xl leading-none text-neutral-950">
-        right now…
-      </p>
-      <dl className="mt-3 border border-neutral-950">
-        {now.map(([label, text]) => (
-          <div
-            key={label}
-            className="flex gap-4 border-b border-neutral-950 px-4 py-3 last:border-b-0 hover:bg-[#f1eaff]"
-          >
-            <dt className="w-24 shrink-0 text-sm text-[#7c4dff]">{label}</dt>
-            <dd className="text-sm text-neutral-800">{text}</dd>
-          </div>
-        ))}
-      </dl>
-    </header>
-    </BlurIn>
-    </div>
+      <div className="hero-intro">
+        <img className="hero-photo" src={portrait} alt="Portrait of Ritesh" />
+        <p>
+          Hey I’m
+          <br />
+          <strong>Ritesh Nishad</strong>
+          <br />
+          Living in Mumbai, India.
+        </p>
+        <h1>
+          A software
+          <br />
+          product designer
+        </h1>
+        <p>
+          I tend to bring a strong sense of taste and a lot of care into the
+          products I design and build.
+        </p>
+        <a className="hero-more" href="#workSection">
+          More →
+        </a>
+      </div>
+    </section>
   );
 }
