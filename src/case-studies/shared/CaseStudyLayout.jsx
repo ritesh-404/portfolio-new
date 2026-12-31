@@ -59,14 +59,14 @@ export default function CaseStudyLayout({
       <div className="mx-auto w-full max-w-[1180px] px-6 py-8 sm:px-10 md:py-12">
         {/* Back button: mobile and tablet only, the sidebar has its own on desktop */}
         <div className="mb-14 md:mb-16 lg:hidden">
-          <BackLinkBtn className={backBtnClass} href="/portfolio" />
+          <BackLinkBtn className={backBtnClass} href="/#work" />
         </div>
 
         <div className="lg:grid lg:grid-cols-[200px_minmax(0,820px)] lg:justify-center lg:gap-16">
           {/* Sidebar */}
           <aside className="hidden lg:block">
             <div className="sticky top-10">
-              <BackLinkBtn className={backBtnClass} href="/portfolio" />
+              <BackLinkBtn className={backBtnClass} href="/#work" />
 
               <nav className="mt-10">
                 <p className="mb-5 font-inter text-sm text-portfolio-text-secondary">
@@ -149,7 +149,7 @@ export default function CaseStudyLayout({
             <div className="flex flex-col gap-16 md:gap-20">{children}</div>
 
             <div className="flex justify-center pt-20 md:pt-28">
-              <BackLinkBtn className={backBtnClass} href="/portfolio" />
+              <BackLinkBtn className={backBtnClass} href="/#work" />
             </div>
           </main>
         </div>

@@ -1,8 +1,8 @@
+import "@fontsource-variable/bricolage-grotesque";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import "@fontsource/geist-sans";
-import "@fontsource/dynalight/400.css";
 
 import App from "./App.jsx";
 

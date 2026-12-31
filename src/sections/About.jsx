@@ -1,83 +1,61 @@
-import MyWorld from "../components/MyWorld";
-import Radio from "../components/Radio";
-import { guavaTree, letter, notes, shelves, spines } from "../data/about";
-import guava from "../assets/vine/guava.webp";
+import { useState } from "react";
 
-const books = shelves.find((s) => s.id === "books").items;
-const films = shelves.find((s) => s.id === "animated").recent;
+import { about, watched } from "../data/content";
+
+// Drop poster images into src/assets/posters and they replace the title list.
+const posters = Object.entries(
+  import.meta.glob("../assets/posters/*.{webp,jpg,jpeg,png}", { eager: true, import: "default" }),
+).map(([path, src]) => ({ src, title: path.split("/").pop().replace(/\.\w+$/, "") }));
+
+const tints = ["#ff8c19", "#3dd3ee", "#b4dc19", "#c9aff0", "#ffafa5"];
 
 export default function About() {
+  const [tab, setTab] = useState("Films");
+
   return (
-    <section id="aboutSection" className="about">
-      <header className="section-head">
-        <p className="script">a bit about the person</p>
-        <h2>About me</h2>
-      </header>
+    <section id="about" className="panel about">
+      <div className="about-me">
+        <h2 className="display">{about.statement}</h2>
+        {about.text.map((text) => (
+          <p key={text}>{text}</p>
+        ))}
+      </div>
 
-      <div className="journal">
-        <article className="card letter">
-          <div>
-            <h3 className="script">{letter.greeting}</h3>
-            {letter.paragraphs.map((text) => (
-              <p key={text}>{text}</p>
-            ))}
-            <p className="script signature">Ritesh</p>
-          </div>
-          <dl>
-            {notes.map(([label, value]) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>{value}</dd>
-              </div>
-            ))}
-          </dl>
-        </article>
+      <div className="box books" data-scroll>
+        <h3 className="display">I read at night</h3>
+        <ol>
+          {about.books.map((book) => (
+            <li key={book}>{book}</li>
+          ))}
+        </ol>
+      </div>
 
-        <article className="card tree-card">
-          <img src={guava} alt="Engraving of a guava on its branch" loading="lazy" />
-          <div>
-            <h3>I grew a guava tree I’ve never tasted</h3>
-            {guavaTree.story.map((text) => (
-              <p key={text}>{text}</p>
-            ))}
-          </div>
-          <ol className="timeline">
-            {guavaTree.timeline.map(([when, what]) => (
-              <li key={when}>
-                <strong>{when}</strong>
-                <span>{what}</span>
-              </li>
-            ))}
-          </ol>
-        </article>
-
-        <article className="card shelf-card">
-          <h3>I read before I sleep</h3>
-          <p>One warm lamp and one book, sometimes for hours.</p>
-          <ul className="shelf">
-            {books.map((title, i) => (
-              <li key={title} style={{ background: spines[i][0], height: spines[i][1] }}>
-                <span>{title}</span>
+      <div className="box watched">
+        <h3 className="display">I watch a lot</h3>
+        {posters.length ? (
+          <ul className="posters">
+            {posters.map((p) => (
+              <li key={p.src}>
+                <img src={p.src} alt={p.title} title={p.title} loading="lazy" />
               </li>
             ))}
           </ul>
-        </article>
-
-        <article className="card ticket-card">
-          <h3>The movies I never outgrew</h3>
-          <p>
-            I’ve loved animated films since I was a kid. These are the ones I
-            watched most recently.
-          </p>
-          <ul className="tickets">
-            {films.map((title) => (
-              <li key={title}>{title}</li>
-            ))}
-          </ul>
-          <MyWorld />
-        </article>
-
-        <Radio />
+        ) : (
+          <>
+            <div className="tabs">
+              {Object.keys(watched).map((name) => (
+                <button key={name} type="button" className="pill" aria-pressed={tab === name} onClick={() => setTab(name)}>
+                  {name}
+                </button>
+              ))}
+            </div>
+            <ul className="titles">
+              {watched[tab].map((title, i) => (
+                <li key={title} style={{ "--tint": tints[i % tints.length] }}>{title}</li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
     </section>
   );
